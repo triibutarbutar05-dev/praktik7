@@ -9,7 +9,7 @@
 
 /* Basic Fetching Demo Styles */
 .basic-fetching-demo {
-  background: #f8f9fa;
+  background: #5c7691;
   padding: 25px;
   border-radius: 12px;
   margin-bottom: 30px;
@@ -26,7 +26,7 @@
 
 /* Advanced Fetching Demo Styles */
 .advanced-fetching-demo {
-  background: #f8f9fa;
+  background: #4b76a1;
   padding: 25px;
   border-radius: 12px;
   margin-bottom: 30px;
@@ -46,7 +46,7 @@
   flex: 1;
   min-width: 300px;
   padding: 12px 15px;
-  border: 2px solid #e9ecef;
+  border: 2px solid #1861aa;
   border-radius: 8px;
   font-size: 16px;
   transition: border-color 0.3s ease;
@@ -71,10 +71,10 @@
 }
 
 .user-card {
-  background: white;
+  background: rgb(82, 16, 16);
   padding: 20px;
   border-radius: 10px;
-  border: 2px solid #e9ecef;
+  border: 2px solid #244361;
   cursor: pointer;
   transition: all 0.3s ease;
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
